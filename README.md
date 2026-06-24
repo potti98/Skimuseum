@@ -1,0 +1,2 @@
+# Skimuseum
+Bilderspeicher Skimuseum
